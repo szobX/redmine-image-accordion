@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Redmine Image Accordion",
+  "version": "1.0.0",
+  "description": "Zamienia obrazy w dziennikach Redmine na accordion do pokazywania/ukrywania",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
